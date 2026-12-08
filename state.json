@@ -1,6 +1,6 @@
 {
-  "last_block": 98555409,
-  "ultimo_resumen": "2026-12-07",
+  "last_block": 98575409,
+  "ultimo_resumen": "2026-12-08",
   "snapshot": {
     "0x55475528321a69c251bbd1a5e002be9baf65d70c": {
       "pol": 9.826926712556277,
@@ -43,6 +43,6 @@
       "nonce": 0
     }
   },
-  "ultima_revision_utc": "2026-12-08 08:39:55 UTC",
+  "ultima_revision_utc": "2026-12-08 20:53:28 UTC",
   "pendientes": []
 }
