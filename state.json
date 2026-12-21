@@ -1,5 +1,5 @@
 {
-  "last_block": 99315409,
+  "last_block": 99335409,
   "ultimo_resumen": "2026-12-21",
   "snapshot": {
     "0x55475528321a69c251bbd1a5e002be9baf65d70c": {
@@ -43,6 +43,6 @@
       "nonce": 0
     }
   },
-  "ultima_revision_utc": "2026-12-21 17:17:31 UTC",
+  "ultima_revision_utc": "2026-12-21 23:40:58 UTC",
   "pendientes": []
 }
